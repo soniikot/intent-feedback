@@ -1,0 +1,37 @@
+name: Bug report
+description: Something in Intent is broken or looks wrong on YouTube
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Describe the problem. A screenshot helps a lot — YouTube changes its layout often.
+      placeholder: The "Block channel" button doesn't appear on channel pages…
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Page where it happens
+      placeholder: https://www.youtube.com/watch?v=…
+  - type: input
+    id: version
+    attributes:
+      label: Intent version
+      description: Shown on chrome://extensions
+      placeholder: 0.2.0
+  - type: dropdown
+    id: browser
+    attributes:
+      label: Browser
+      options:
+        - Chrome
+        - Edge
+        - Brave
+        - Other Chromium
+  - type: textarea
+    id: extensions
+    attributes:
+      label: Other YouTube-related extensions installed
+      description: Ad blockers, downloaders, "distraction-free" tools — they often conflict.
